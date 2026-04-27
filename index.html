@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fleet — a calm dashboard for your Claude Code agents</title>
+    <meta name="description" content="Fleet gives every Claude Code orchestrator its own browser, its own live preview, and its own schedule — so you can watch your agents build instead of guessing." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Inter:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <!-- fleetview design-mode inspector. Dormant until the dashboard
+         (parent frame) toggles it via postMessage. Served by fleetview
+         so improvements roll out without re-scaffolding artifacts. -->
+    <script src="http://localhost:8080/__inspector.js" defer></script>
+  </body>
+</html>
